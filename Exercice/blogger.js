@@ -19,8 +19,12 @@ $(document).ready(function() {
     //Envoie une requête HTTP GET
     //Adresse où récupérer les données
     //Fonction exécutée si la requête réussit
-    $.get(url, null, success);
-    
+    $.get(url, null, success).fail(function(error) {
+    //Affiche le message d'erreur dans la console du navigateur.
+    console.log(error.responseText);
+    alert(error.responseText);
+});
+
 });
 
 
