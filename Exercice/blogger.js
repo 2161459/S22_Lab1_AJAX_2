@@ -16,7 +16,10 @@ $(document).ready(function() {
         $("#posts").html(html);
     };
     
-    //$.get(url, null, success);
+    //Envoie une requête HTTP GET
+    //Adresse où récupérer les données
+    //Fonction exécutée si la requête réussit
+    $.get(url, null, success);
 });
 
 
