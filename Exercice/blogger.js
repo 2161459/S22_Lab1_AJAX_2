@@ -5,7 +5,7 @@ let html = "";
 
 $.support.cors = true;
 $(document).ready(function() {
-    let url = "https://www.googleapis.com/blogger/v3/blogs/" + MAUVAISblogId + "/posts?key=" + apikey;
+    let url = "https://www.googleapis.com/blogger/v3/blogs/" + blogId + "/posts?key=" + apikey;
     let success = function(data) {
         $.each(data.items, function(index, value) {
             html += '<h3><a href="' + value.url + '">' + value.title + '</a></h3>'
