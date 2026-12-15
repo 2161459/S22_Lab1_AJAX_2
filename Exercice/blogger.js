@@ -10,6 +10,8 @@ $(document).ready(function() {
         $.each(data.items, function(index, value) {
             html += '<h3><a href="' + value.url + '">' + value.title + '</a></h3>'
                     + '<br>Publié par <a href="' + value.author.url + '">' + value.author.displayName + '</a>'
+                    + '<br>Date de publication: ' + value.published
+                    + '<br>Réponses: ' + value.replies.totalItems;
                     /*Ajoutez les items supplémentaires ici*/
                     ;
         });
