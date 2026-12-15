@@ -20,6 +20,7 @@ $(document).ready(function() {
     //Adresse où récupérer les données
     //Fonction exécutée si la requête réussit
     $.get(url, null, success);
+    
 });
 
 
